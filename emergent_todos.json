@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Modificare /app/frontend/src/App.js per avvolgere le route esistenti con <AuthProvider> e <AuthGate>",
+    "status": "completed"
+  },
+  {
+    "content": "Aggiungere route pubbliche per /auth/login, /auth/register in App.js",
+    "status": "completed"
+  },
+  {
+    "content": "Aggiungere route admin per /admin/login e /admin in App.js",
+    "status": "completed"
+  },
+  {
+    "content": "Verificare che l'interceptor JWT funzioni correttamente per tutte le API calls",
+    "status": "completed"
+  },
+  {
+    "content": "Controllare i log frontend e backend per errori dopo l'integrazione",
+    "status": "completed"
+  },
+  {
+    "content": "Test E2E completo del flusso auth con testing agent o screenshot tool",
+    "status": "completed"
+  }
+]
